@@ -2,24 +2,25 @@ import type { DatabaseSync } from 'node:sqlite';
 import { hashPassword } from '../auth/auth';
 
 export const GENERATED_MEDIA_ASSETS = {
-  heroKitchen: '/src/assets/images/hero_home_kitchen_1796908147721.jpg',
-  puranpoli: '/src/assets/images/dish_puranpoli_thali_1796908148421.jpg',
-  misalPav: '/src/assets/images/dish_misal_pav_1796967479445.jpg',
-  thalipeeth: '/src/assets/images/dish_thalipeeth_1796967480394.jpg',
-  littiChokha: '/src/assets/images/dish_litti_chokha_1796908147599.jpg',
-  thekua: '/src/assets/images/dish_thekua_1796967481327.jpg',
-  dhokla: '/src/assets/images/dish_dhokla_thepla_1796908152408.jpg',
-  methiThepla: '/src/assets/images/dish_methi_thepla_1796967523268.jpg',
-  choleBhature: '/src/assets/images/dish_chole_bhature_1796967481545.jpg',
-  rajmaChawal: '/src/assets/images/dish_rajma_chawal_1796967481808.jpg',
-  dalBaati: '/src/assets/images/dish_dal_baati_1796908151253.jpg',
-  idliSambar: '/src/assets/images/dish_idli_sambar_1796967522667.jpg',
-  masalaDosa: '/src/assets/images/dish_masala_dosa_1796967523827.jpg',
-  appamStew: '/src/assets/images/dish_appam_stew_1796967523161.jpg',
-  luchiAloo: '/src/assets/images/dish_luchi_aloo_1796967522138.jpg',
-  mishtiDoi: '/src/assets/images/dish_mishti_doi_1796967522825.jpg',
-  festivalModak: '/src/assets/images/dish_festival_modak_1796908150605.jpg',
+  heroKitchen: '/images/hero_home_kitchen_1796908147721.jpg',
+  puranpoli: '/images/dish_puranpoli_thali_1796908148421.jpg',
+  misalPav: '/images/dish_misal_pav_1796967479445.jpg',
+  thalipeeth: '/images/dish_thalipeeth_1796967480394.jpg',
+  littiChokha: '/images/dish_litti_chokha_1796908147599.jpg',
+  thekua: '/images/dish_thekua_1796967481327.jpg',
+  dhokla: '/images/dish_dhokla_thepla_1796908152408.jpg',
+  methiThepla: '/images/dish_methi_thepla_1796967523268.jpg',
+  choleBhature: '/images/dish_chole_bhature_1796967481545.jpg',
+  rajmaChawal: '/images/dish_rajma_chawal_1796967481808.jpg',
+  dalBaati: '/images/dish_dal_baati_1796908151253.jpg',
+  idliSambar: '/images/dish_idli_sambar_1796967522667.jpg',
+  masalaDosa: '/images/dish_masala_dosa_1796967523827.jpg',
+  appamStew: '/images/dish_appam_stew_1796967523161.jpg',
+  luchiAloo: '/images/dish_luchi_aloo_1796967522138.jpg',
+  mishtiDoi: '/images/dish_mishti_doi_1796967522825.jpg',
+  festivalModak: '/images/dish_festival_modak_1796908150605.jpg',
 } as const;
+
 
 export const SEED_DISH_IMAGE_BY_ID: Record<string, string> = {
   MH_PURANPOLI: GENERATED_MEDIA_ASSETS.puranpoli,
