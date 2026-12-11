@@ -1,0 +1,6995 @@
+{
+  "modelId": "gbdt-e5557b88-20261210124502",
+  "modelName": "DemandGradientBoostingRegressor",
+  "algorithm": "gradient_boosting",
+  "hyperparameters": {
+    "nEstimators": 45,
+    "learningRate": 0.12,
+    "maxDepth": 4,
+    "minSamplesSplit": 8,
+    "subsampleRatio": 0.85,
+    "seed": 202603
+  },
+  "preprocessor": {
+    "version": "prep-v1",
+    "featureNames": [
+      "price",
+      "chef_capacity",
+      "prev_slot_demand",
+      "rolling_7d_avg_demand",
+      "local_demand_trend",
+      "day_of_week_sin",
+      "day_of_week_cos",
+      "is_weekend",
+      "is_festival",
+      "cuisine_Maharashtra",
+      "cuisine_Bihar",
+      "cuisine_Gujarat",
+      "cuisine_Punjab",
+      "cuisine_Rajasthan",
+      "cuisine_South India",
+      "cuisine_Bengal",
+      "category_thali_meal",
+      "category_snack",
+      "category_sweet_festive",
+      "category_street_homestyle",
+      "category_rice_combo",
+      "slot_breakfast",
+      "slot_lunch",
+      "slot_dinner",
+      "season_winter",
+      "season_summer",
+      "season_monsoon",
+      "season_festive_autumn",
+      "segment_hostel_student",
+      "segment_pg_resident",
+      "segment_working_professional",
+      "segment_family_household"
+    ],
+    "cuisines": [
+      "Maharashtra",
+      "Bihar",
+      "Gujarat",
+      "Punjab",
+      "Rajasthan",
+      "South India",
+      "Bengal"
+    ],
+    "dishCategories": [
+      "thali_meal",
+      "snack",
+      "sweet_festive",
+      "street_homestyle",
+      "rice_combo"
+    ],
+    "mealSlots": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "seasons": [
+      "winter",
+      "summer",
+      "monsoon",
+      "festive_autumn"
+    ],
+    "customerSegments": [
+      "hostel_student",
+      "pg_resident",
+      "working_professional",
+      "family_household"
+    ],
+    "numericFeatures": [
+      "price",
+      "chef_capacity",
+      "prev_slot_demand",
+      "rolling_7d_avg_demand",
+      "local_demand_trend",
+      "day_of_week_sin",
+      "day_of_week_cos",
+      "is_weekend",
+      "is_festival"
+    ],
+    "scalers": {
+      "price": {
+        "mean": 119.610215,
+        "std": 23.686232
+      },
+      "chef_capacity": {
+        "mean": 42.177083,
+        "std": 9.799359
+      },
+      "prev_slot_demand": {
+        "mean": 32.628024,
+        "std": 10.737509
+      },
+      "rolling_7d_avg_demand": {
+        "mean": 32.555974,
+        "std": 10.288878
+      },
+      "local_demand_trend": {
+        "mean": 1.013089,
+        "std": 0.054791
+      },
+      "day_of_week_sin": {
+        "mean": 0.014675,
+        "std": 0.705932
+      },
+      "day_of_week_cos": {
+        "mean": 0.011703,
+        "std": 0.708031
+      },
+      "is_weekend": {
+        "mean": 0.291667,
+        "std": 0.45453
+      },
+      "is_festival": {
+        "mean": 0.052083,
+        "std": 0.222195
+      }
+    }
+  },
+  "trees": [
+    {
+      "isLeaf": false,
+      "value": 0.015559,
+      "featureIndex": 3,
+      "threshold": -0.047233,
+      "left": {
+        "isLeaf": false,
+        "value": -9.033034,
+        "featureIndex": 3,
+        "threshold": -0.866564,
+        "left": {
+          "isLeaf": false,
+          "value": -13.443183,
+          "featureIndex": 3,
+          "threshold": -1.32434,
+          "left": {
+            "isLeaf": false,
+            "value": -16.778302,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -17.264307
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -8.254523
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -11.210506,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -12.080768
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -9.097014
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -4.622884,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -6.0321,
+            "featureIndex": 3,
+            "threshold": -0.39421,
+            "left": {
+              "isLeaf": true,
+              "value": -7.747434
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -3.443872
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.247135,
+            "featureIndex": 3,
+            "threshold": -0.477795,
+            "left": {
+              "isLeaf": true,
+              "value": -3.329698
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.812028
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 8.205625,
+        "featureIndex": 3,
+        "threshold": 0.966483,
+        "left": {
+          "isLeaf": false,
+          "value": 3.902376,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 2.477779,
+            "featureIndex": 3,
+            "threshold": 0.401796,
+            "left": {
+              "isLeaf": true,
+              "value": 0.71157
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.642809
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 7.33634,
+            "featureIndex": 3,
+            "threshold": 0.313837,
+            "left": {
+              "isLeaf": true,
+              "value": 5.060724
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 9.514707
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 14.349752,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 12.721124,
+            "featureIndex": 3,
+            "threshold": 1.59143,
+            "left": {
+              "isLeaf": true,
+              "value": 11.528971
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 16.471438
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 18.700046,
+            "featureIndex": 3,
+            "threshold": 1.368859,
+            "left": {
+              "isLeaf": true,
+              "value": 16.228383
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 21.011211
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.061669,
+      "featureIndex": 3,
+      "threshold": -0.070559,
+      "left": {
+        "isLeaf": false,
+        "value": -8.175112,
+        "featureIndex": 3,
+        "threshold": -0.949664,
+        "left": {
+          "isLeaf": false,
+          "value": -12.172107,
+          "featureIndex": 3,
+          "threshold": -1.485679,
+          "left": {
+            "isLeaf": false,
+            "value": -15.432078,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -15.769345
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -8.83663
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -10.533263,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -11.348531
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -8.544618
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -4.661061,
+          "featureIndex": 3,
+          "threshold": -0.505009,
+          "left": {
+            "isLeaf": false,
+            "value": -6.36686,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -7.402666
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -3.798485
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -2.641347,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -3.959053
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.453728
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 7.052642,
+        "featureIndex": 3,
+        "threshold": 0.841591,
+        "left": {
+          "isLeaf": false,
+          "value": 3.05026,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 1.800921,
+            "featureIndex": 3,
+            "threshold": 0.39159,
+            "left": {
+              "isLeaf": true,
+              "value": 0.445389
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.74425
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 6.173608,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": 5.613645
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 12.860224
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 12.384534,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 10.825261,
+            "featureIndex": 3,
+            "threshold": 1.382952,
+            "left": {
+              "isLeaf": true,
+              "value": 8.983758
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 13.007782
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 16.287444,
+            "featureIndex": 3,
+            "threshold": 1.355252,
+            "left": {
+              "isLeaf": true,
+              "value": 13.995459
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 18.782516
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.014362,
+      "featureIndex": 3,
+      "threshold": -0.158032,
+      "left": {
+        "isLeaf": false,
+        "value": -7.477442,
+        "featureIndex": 3,
+        "threshold": -0.893778,
+        "left": {
+          "isLeaf": false,
+          "value": -10.581861,
+          "featureIndex": 3,
+          "threshold": -1.32434,
+          "left": {
+            "isLeaf": false,
+            "value": -12.971695,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -13.316281
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -6.395845
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -8.836557,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -9.10723
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.727092
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -4.164128,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -4.614542,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -5.617217
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.142192
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 3.694809,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.509066
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 6.384954
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 5.833137,
+        "featureIndex": 3,
+        "threshold": 0.827498,
+        "left": {
+          "isLeaf": false,
+          "value": 2.394732,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 1.305821,
+            "featureIndex": 3,
+            "threshold": 0.364863,
+            "left": {
+              "isLeaf": true,
+              "value": 0.084077
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.0865
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 5.148771,
+            "featureIndex": 3,
+            "threshold": 0.313837,
+            "left": {
+              "isLeaf": true,
+              "value": 3.532462
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 7.335541
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 10.8805,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 9.535097,
+            "featureIndex": 3,
+            "threshold": 1.382952,
+            "left": {
+              "isLeaf": true,
+              "value": 7.959926
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 11.493418
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 14.327056,
+            "featureIndex": 3,
+            "threshold": 1.368859,
+            "left": {
+              "isLeaf": true,
+              "value": 12.361165
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 16.846719
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.012272,
+      "featureIndex": 3,
+      "threshold": 0.008167,
+      "left": {
+        "isLeaf": false,
+        "value": -5.955062,
+        "featureIndex": 3,
+        "threshold": -0.876769,
+        "left": {
+          "isLeaf": false,
+          "value": -9.179807,
+          "featureIndex": 10,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -8.051639,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -8.820852
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -6.288366
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -12.197659,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -12.514315
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -4.070129
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -3.060177,
+          "featureIndex": 3,
+          "threshold": -0.39421,
+          "left": {
+            "isLeaf": false,
+            "value": -4.380583,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -4.805422
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.308992
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.212575,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -2.227053
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.956309
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 5.727345,
+        "featureIndex": 3,
+        "threshold": 1.008276,
+        "left": {
+          "isLeaf": false,
+          "value": 2.804492,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 1.797712,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.537012
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.269366
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 5.30535,
+            "featureIndex": 3,
+            "threshold": 0.425122,
+            "left": {
+              "isLeaf": true,
+              "value": 3.713633
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 7.234704
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 9.983333,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 8.851806,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 7.502898
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 10.698124
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 12.940909,
+            "featureIndex": 3,
+            "threshold": 1.521937,
+            "left": {
+              "isLeaf": true,
+              "value": 11.832029
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 15.253042
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.01431,
+      "featureIndex": 3,
+      "threshold": 0.036352,
+      "left": {
+        "isLeaf": false,
+        "value": -5.21924,
+        "featureIndex": 3,
+        "threshold": -0.848098,
+        "left": {
+          "isLeaf": false,
+          "value": -7.982136,
+          "featureIndex": 3,
+          "threshold": -1.435625,
+          "left": {
+            "isLeaf": false,
+            "value": -10.443687,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -11.411961
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -8.116432
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -6.847834,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -7.130386
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.18267
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -2.584852,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -3.48848,
+            "featureIndex": 3,
+            "threshold": -0.300419,
+            "left": {
+              "isLeaf": true,
+              "value": -4.596052
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.53199
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.303563,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.765179
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.866542
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 5.206651,
+        "featureIndex": 3,
+        "threshold": 0.952876,
+        "left": {
+          "isLeaf": false,
+          "value": 2.551527,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 2.188053,
+            "featureIndex": 3,
+            "threshold": 0.483923,
+            "left": {
+              "isLeaf": true,
+              "value": 1.129715
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.881393
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 8.972898,
+            "featureIndex": 22,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 7.563736
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 11.227556
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 8.772944,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 7.691644,
+            "featureIndex": 3,
+            "threshold": 1.59143,
+            "left": {
+              "isLeaf": true,
+              "value": 6.791074
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 10.508321
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 11.497258,
+            "featureIndex": 3,
+            "threshold": 1.563244,
+            "left": {
+              "isLeaf": true,
+              "value": 10.48053
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 14.121836
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.009828,
+      "featureIndex": 3,
+      "threshold": 0.080089,
+      "left": {
+        "isLeaf": false,
+        "value": -4.484194,
+        "featureIndex": 3,
+        "threshold": -0.848098,
+        "left": {
+          "isLeaf": false,
+          "value": -7.181571,
+          "featureIndex": 3,
+          "threshold": -1.32434,
+          "left": {
+            "isLeaf": false,
+            "value": -9.102236,
+            "featureIndex": 3,
+            "threshold": -1.713109,
+            "left": {
+              "isLeaf": true,
+              "value": -10.945182
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -8.232274
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -5.924119,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -6.119067
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.414314
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -2.132333,
+          "featureIndex": 3,
+          "threshold": -0.505009,
+          "left": {
+            "isLeaf": false,
+            "value": -3.728526,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -4.559459
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.839143
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.066912,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -1.90575
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.048104
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 4.655577,
+        "featureIndex": 3,
+        "threshold": 1.077282,
+        "left": {
+          "isLeaf": false,
+          "value": 2.489401,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 1.587933,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.414979
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.887061
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 4.72826,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": 4.210488
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 9.724751
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 7.857374,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 6.958532,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 5.787067
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 8.74873
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 10.113905,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": 9.691812
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 14.721759
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.070611,
+      "featureIndex": 3,
+      "threshold": -0.172125,
+      "left": {
+        "isLeaf": false,
+        "value": -4.5936,
+        "featureIndex": 3,
+        "threshold": -1.116349,
+        "left": {
+          "isLeaf": false,
+          "value": -7.29278,
+          "featureIndex": 3,
+          "threshold": -1.644103,
+          "left": {
+            "isLeaf": false,
+            "value": -9.22554,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -10.144129
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -7.092044
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -6.58433,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -7.220529
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -5.013468
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -3.173757,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -3.485293,
+            "featureIndex": 3,
+            "threshold": -0.741186,
+            "left": {
+              "isLeaf": true,
+              "value": -4.809704
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.587387
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 2.661221,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.998192
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 5.393341
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 3.48773,
+        "featureIndex": 3,
+        "threshold": 0.693373,
+        "left": {
+          "isLeaf": false,
+          "value": 1.112316,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 0.868415,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 0.199831
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.588092
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 6.603769,
+            "featureIndex": 3,
+            "threshold": 0.195748,
+            "left": {
+              "isLeaf": true,
+              "value": 4.830181
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 7.910624
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 6.367919,
+          "featureIndex": 3,
+          "threshold": 1.382952,
+          "left": {
+            "isLeaf": false,
+            "value": 5.173751,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 4.315373
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 7.272876
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 8.101979,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 7.327629
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 10.134647
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.01866,
+      "featureIndex": 3,
+      "threshold": 0.008167,
+      "left": {
+        "isLeaf": false,
+        "value": -3.636624,
+        "featureIndex": 3,
+        "threshold": -0.838378,
+        "left": {
+          "isLeaf": false,
+          "value": -5.441736,
+          "featureIndex": 3,
+          "threshold": -1.255334,
+          "left": {
+            "isLeaf": false,
+            "value": -6.748187,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -7.485612
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -5.097363
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -4.362494,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -4.966484
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.923577
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -1.784473,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -2.539873,
+            "featureIndex": 1,
+            "threshold": -0.68138,
+            "left": {
+              "isLeaf": true,
+              "value": -3.617047
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.535481
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.032761,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.354194
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.220046
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 3.481144,
+        "featureIndex": 3,
+        "threshold": 0.693373,
+        "left": {
+          "isLeaf": false,
+          "value": 1.3739,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 1.106343,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 0.517232
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.653647
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 5.848042,
+            "featureIndex": 22,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 4.761019
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 7.771236
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 5.555869,
+          "featureIndex": 3,
+          "threshold": 1.660436,
+          "left": {
+            "isLeaf": false,
+            "value": 4.963808,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 4.247188
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 6.807911
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 8.389304,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 7.596816
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 10.459996
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.023037,
+      "featureIndex": 3,
+      "threshold": 0.133545,
+      "left": {
+        "isLeaf": false,
+        "value": -3.018205,
+        "featureIndex": 3,
+        "threshold": -0.741186,
+        "left": {
+          "isLeaf": false,
+          "value": -4.685896,
+          "featureIndex": 3,
+          "threshold": -1.185355,
+          "left": {
+            "isLeaf": false,
+            "value": -5.794386,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -6.036164
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.361792
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -3.574212,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -3.828504
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.815673
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -1.198668,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -1.443873,
+            "featureIndex": 1,
+            "threshold": -0.579332,
+            "left": {
+              "isLeaf": true,
+              "value": -2.602452
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.599765
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 3.437241,
+            "featureIndex": 17,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 4.30283
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.840473
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 3.307149,
+        "featureIndex": 3,
+        "threshold": 1.149205,
+        "left": {
+          "isLeaf": false,
+          "value": 1.962078,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 1.703347,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.829851
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.896836
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 6.178227,
+            "featureIndex": 6,
+            "threshold": -0.809919,
+            "left": {
+              "isLeaf": true,
+              "value": 4.652471
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 6.967412
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 5.649481,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 6.235351,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 7.057902
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.975593
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 3.568425,
+            "featureIndex": 3,
+            "threshold": 1.438838,
+            "left": {
+              "isLeaf": true,
+              "value": 2.409817
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.469565
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.025608,
+      "featureIndex": 3,
+      "threshold": 0.192346,
+      "left": {
+        "isLeaf": false,
+        "value": -2.565052,
+        "featureIndex": 3,
+        "threshold": -0.741186,
+        "left": {
+          "isLeaf": false,
+          "value": -4.16414,
+          "featureIndex": 3,
+          "threshold": -1.574124,
+          "left": {
+            "isLeaf": false,
+            "value": -6.208687,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -6.915228
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -4.611289
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -3.584401,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -3.836418
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.760724
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -1.016149,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -1.783069,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -2.494746
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.008393
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.051779,
+            "featureIndex": 3,
+            "threshold": -0.310624,
+            "left": {
+              "isLeaf": true,
+              "value": -1.031177
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.127369
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 3.021724,
+        "featureIndex": 3,
+        "threshold": 0.785705,
+        "left": {
+          "isLeaf": false,
+          "value": 1.43743,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 1.196731,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 0.647757
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.661951
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 5.61758,
+            "featureIndex": 0,
+            "threshold": -1.566742,
+            "left": {
+              "isLeaf": true,
+              "value": 2.059982
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 6.164903
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 4.479063,
+          "featureIndex": 3,
+          "threshold": 1.660436,
+          "left": {
+            "isLeaf": false,
+            "value": 4.007919,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 3.41867
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 5.487311
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 6.721525,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 6.036581
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 8.334458
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.023984,
+      "featureIndex": 3,
+      "threshold": -0.264944,
+      "left": {
+        "isLeaf": false,
+        "value": -2.908097,
+        "featureIndex": 3,
+        "threshold": -1.129955,
+        "left": {
+          "isLeaf": false,
+          "value": -4.430545,
+          "featureIndex": 3,
+          "threshold": -1.713109,
+          "left": {
+            "isLeaf": false,
+            "value": -6.252068,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -6.754289
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -5.116613
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -3.972109,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -4.769416
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.941742
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -2.07176,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -2.270226,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -2.85199
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.891566
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.940969,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.118237
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.274736
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 2.028849,
+        "featureIndex": 3,
+        "threshold": 0.602498,
+        "left": {
+          "isLeaf": false,
+          "value": 0.485489,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.266268,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.934881
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.494957
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.506873,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 0.997381
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.325476
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 3.7349,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 2.920762,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.030105
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.840623
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 4.991505,
+            "featureIndex": 3,
+            "threshold": 1.341645,
+            "left": {
+              "isLeaf": true,
+              "value": 4.089276
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 6.483653
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.005498,
+      "featureIndex": 3,
+      "threshold": 0.221018,
+      "left": {
+        "isLeaf": false,
+        "value": -1.886634,
+        "featureIndex": 3,
+        "threshold": -0.67218,
+        "left": {
+          "isLeaf": false,
+          "value": -3.105738,
+          "featureIndex": 3,
+          "threshold": -1.185355,
+          "left": {
+            "isLeaf": false,
+            "value": -4.025432,
+            "featureIndex": 3,
+            "threshold": -1.713109,
+            "left": {
+              "isLeaf": true,
+              "value": -5.628125
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -3.601732
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -2.339327,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -2.930928
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.875892
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.60578,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -1.134442,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.906898
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.28276
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.701264,
+            "featureIndex": 1,
+            "threshold": 1.053428,
+            "left": {
+              "isLeaf": true,
+              "value": 0.502823
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 5.439046
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 2.414439,
+        "featureIndex": 3,
+        "threshold": 1.160868,
+        "left": {
+          "isLeaf": false,
+          "value": 1.482888,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 1.925718,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.477593
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.34446
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.084272,
+            "featureIndex": 3,
+            "threshold": 0.480521,
+            "left": {
+              "isLeaf": true,
+              "value": -0.97706
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.567765
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 3.987276,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 3.756192,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.989671
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.989733
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 8.539637,
+            "featureIndex": 3,
+            "threshold": 1.452445,
+            "left": {
+              "isLeaf": true,
+              "value": 7.541119
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 9.538155
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.035576,
+      "featureIndex": 3,
+      "threshold": 0.170478,
+      "left": {
+        "isLeaf": false,
+        "value": -1.712472,
+        "featureIndex": 2,
+        "threshold": -0.756975,
+        "left": {
+          "isLeaf": false,
+          "value": -2.830557,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -3.029473,
+            "featureIndex": 0,
+            "threshold": 1.283015,
+            "left": {
+              "isLeaf": true,
+              "value": -2.597833
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -4.424445
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.021181,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.223473
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.714765
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.634491,
+          "featureIndex": 12,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.686579,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.84384
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.36152
+            }
+          },
+          "right": {
+            "isLeaf": true,
+            "value": 8.389734
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 2.096798,
+        "featureIndex": 3,
+        "threshold": 1.28576,
+        "left": {
+          "isLeaf": false,
+          "value": 1.36398,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 0.882294,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.200836
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.749842
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 2.585769,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.952392
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.439945
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 3.888612,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 3.693551,
+            "featureIndex": 3,
+            "threshold": 1.757629,
+            "left": {
+              "isLeaf": true,
+              "value": 3.179782
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 5.267376
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 7.802009,
+            "featureIndex": 5,
+            "threshold": -0.881859,
+            "left": {
+              "isLeaf": true,
+              "value": 8.666069
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 6.691075
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.053515,
+      "featureIndex": 3,
+      "threshold": -0.264944,
+      "left": {
+        "isLeaf": false,
+        "value": -2.002462,
+        "featureIndex": 3,
+        "threshold": -1.116349,
+        "left": {
+          "isLeaf": false,
+          "value": -3.02642,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -3.54748,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -4.249753
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.697671
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.874834,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.755773
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.555344
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -1.40437,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -2.023802,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -2.620435
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.884777
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.523401,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.68077
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.587674
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 1.479212,
+        "featureIndex": 3,
+        "threshold": 0.600068,
+        "left": {
+          "isLeaf": false,
+          "value": 0.380625,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 0.208263,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -0.224666
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.19919
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 3.346856,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 4.557899
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.817118
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 2.689048,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 2.165677,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.48839
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.126252
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 3.954701,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 3.407734
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 5.158028
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.012891,
+      "featureIndex": 3,
+      "threshold": 0.341536,
+      "left": {
+        "isLeaf": false,
+        "value": -1.148637,
+        "featureIndex": 3,
+        "threshold": -0.643994,
+        "left": {
+          "isLeaf": false,
+          "value": -2.147836,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -2.606762,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -3.284783
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.756314
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.104279,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -1.280074
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.830142
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.266578,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -0.434369,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.938478
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.240699
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 2.677064,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 3.356695
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.402757
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 1.961145,
+        "featureIndex": 3,
+        "threshold": 1.20266,
+        "left": {
+          "isLeaf": false,
+          "value": 1.247495,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 1.071272,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.53705
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.833323
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 4.255441,
+            "featureIndex": 17,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 4.987894
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.86378
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 2.896027,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 2.732897,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.133642
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.73864
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 6.571238,
+            "featureIndex": 3,
+            "threshold": 1.452445,
+            "left": {
+              "isLeaf": true,
+              "value": 5.653846
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 7.603304
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.011559,
+      "featureIndex": 3,
+      "threshold": 0.425122,
+      "left": {
+        "isLeaf": false,
+        "value": -1.012345,
+        "featureIndex": 3,
+        "threshold": -0.488,
+        "left": {
+          "isLeaf": false,
+          "value": -1.780566,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -1.928829,
+            "featureIndex": 10,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.644826
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -3.254803
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.978424,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.919807
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.572938
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.085962,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -0.482386,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.068276
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.138798
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.779423,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.425306
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.631356
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 1.864915,
+        "featureIndex": 3,
+        "threshold": 1.716322,
+        "left": {
+          "isLeaf": false,
+          "value": 1.610194,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 1.441832,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.876859
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.228759
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 4.430258,
+            "featureIndex": 4,
+            "threshold": 0.591539,
+            "left": {
+              "isLeaf": true,
+              "value": 4.835421
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.607023
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 3.874375,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 4.452081,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 5.135583
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.942682
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.852405,
+            "featureIndex": 3,
+            "threshold": 1.834411,
+            "left": {
+              "isLeaf": true,
+              "value": 0.78646
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.91835
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.002112,
+      "featureIndex": 1,
+      "threshold": -0.477285,
+      "left": {
+        "isLeaf": false,
+        "value": -1.475163,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": -1.615673,
+          "featureIndex": 3,
+          "threshold": -1.129955,
+          "left": {
+            "isLeaf": false,
+            "value": -2.360282,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -2.727682
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.473576
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.172157,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.667112
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.477623
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.308695,
+          "featureIndex": 18,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.936522,
+            "featureIndex": 15,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.890464
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.10764
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 3.208494,
+            "featureIndex": 3,
+            "threshold": -1.60231,
+            "left": {
+              "isLeaf": true,
+              "value": -0.188815
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.017377
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.966055,
+        "featureIndex": 3,
+        "threshold": 0.647206,
+        "left": {
+          "isLeaf": false,
+          "value": 0.265036,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -0.10594,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.646405
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.48383
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.102542,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.632878
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.144968
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.86453,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 1.487963,
+            "featureIndex": 3,
+            "threshold": 1.424745,
+            "left": {
+              "isLeaf": true,
+              "value": 1.045653
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.26263
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 2.861204,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": 2.658442
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 5.145654
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.023475,
+      "featureIndex": 3,
+      "threshold": 0.327929,
+      "left": {
+        "isLeaf": false,
+        "value": -0.794418,
+        "featureIndex": 3,
+        "threshold": -0.977364,
+        "left": {
+          "isLeaf": false,
+          "value": -1.729035,
+          "featureIndex": 3,
+          "threshold": -1.727202,
+          "left": {
+            "isLeaf": false,
+            "value": -3.148992,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -2.921903
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -4.189814
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.524439,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.977479
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.939727
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.316784,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -0.446343,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -0.794216
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.420265
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 2.098391,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.618952
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.996025
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 1.367828,
+        "featureIndex": 3,
+        "threshold": 1.271667,
+        "left": {
+          "isLeaf": false,
+          "value": 0.908571,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 1.202026,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 0.830644
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.043997
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.098468,
+            "featureIndex": 0,
+            "threshold": -0.511277,
+            "left": {
+              "isLeaf": true,
+              "value": 0.280757
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.628074
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 2.197455,
+          "featureIndex": 30,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 2.533842,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 3.055995
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.990762
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.024525,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": 0.794511
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 4.290723
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.008248,
+      "featureIndex": 1,
+      "threshold": -0.375237,
+      "left": {
+        "isLeaf": false,
+        "value": -1.14247,
+        "featureIndex": 7,
+        "threshold": 0.458348,
+        "left": {
+          "isLeaf": false,
+          "value": -1.473975,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -1.920509,
+            "featureIndex": 3,
+            "threshold": -0.713486,
+            "left": {
+              "isLeaf": true,
+              "value": -2.27537
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.290689
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.913802,
+            "featureIndex": 3,
+            "threshold": -1.060949,
+            "left": {
+              "isLeaf": true,
+              "value": -1.512315
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.437567
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.332003,
+          "featureIndex": 21,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.069889,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.135366
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.648398
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.290361,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.69222
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.67641
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.810955,
+        "featureIndex": 3,
+        "threshold": 0.483923,
+        "left": {
+          "isLeaf": false,
+          "value": 0.147138,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.389508,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.720717
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.661602
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.720923,
+            "featureIndex": 22,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.831364
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.033756
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.332007,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 0.979841,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.547991
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.598049
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 2.202765,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.492482
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.775906
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.023944,
+      "featureIndex": 3,
+      "threshold": 0.483923,
+      "left": {
+        "isLeaf": false,
+        "value": -0.536166,
+        "featureIndex": 1,
+        "threshold": -0.477285,
+        "left": {
+          "isLeaf": false,
+          "value": -0.987349,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -1.295227,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.652475
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.835403
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.256665,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.421716
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.873283
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.066023,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -0.040182,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -0.298865
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.595584
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.7826,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.524212
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.845827
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 1.219815,
+        "featureIndex": 3,
+        "threshold": 1.702229,
+        "left": {
+          "isLeaf": false,
+          "value": 1.016546,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 0.907917,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.508362
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.461037
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 3.038258,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 3.593743
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.371801
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 2.640689,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 2.182488,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.52263
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.77333
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 3.778291,
+            "featureIndex": 4,
+            "threshold": 0.21739,
+            "left": {
+              "isLeaf": true,
+              "value": 4.603934
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.427239
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.003041,
+      "featureIndex": 1,
+      "threshold": -0.375237,
+      "left": {
+        "isLeaf": false,
+        "value": -0.8849,
+        "featureIndex": 21,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": -0.590512,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -0.701264,
+            "featureIndex": 4,
+            "threshold": 2.106386,
+            "left": {
+              "isLeaf": true,
+              "value": -0.564897
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.373684
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.699443,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.058696
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.847966
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -1.558701,
+          "featureIndex": 0,
+          "threshold": 0.333096,
+          "left": {
+            "isLeaf": false,
+            "value": -0.998545,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.458516
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.470625
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -2.354712,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -2.117183
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -3.287232
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.631825,
+        "featureIndex": 2,
+        "threshold": 0.919392,
+        "left": {
+          "isLeaf": false,
+          "value": 0.238257,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": 0.137104,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.178243
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.540844
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.929755,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.606762
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.017267
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.364598,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 1.643332,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.027521
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.584121
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.36414,
+            "featureIndex": 2,
+            "threshold": 1.291918,
+            "left": {
+              "isLeaf": true,
+              "value": -0.238063
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.83252
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.01791,
+      "featureIndex": 3,
+      "threshold": -0.288756,
+      "left": {
+        "isLeaf": false,
+        "value": -0.776928,
+        "featureIndex": 7,
+        "threshold": 0.458348,
+        "left": {
+          "isLeaf": false,
+          "value": -1.051079,
+          "featureIndex": 0,
+          "threshold": 1.283015,
+          "left": {
+            "isLeaf": false,
+            "value": -0.867531,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.26684
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.422941
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.999667,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.503898
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.503839
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.123593,
+          "featureIndex": 22,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.409679,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.19219
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.714612
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.388572,
+            "featureIndex": 1,
+            "threshold": -0.579332,
+            "left": {
+              "isLeaf": true,
+              "value": 0.847103
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 7.480099
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.57451,
+        "featureIndex": 3,
+        "threshold": 1.507844,
+        "left": {
+          "isLeaf": false,
+          "value": 0.4056,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 0.158687,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": 0.08502
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.820899
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.002739,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.627573
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.777275
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.735433,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 1.991695,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.435013
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.06887
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.71713,
+            "featureIndex": 2,
+            "threshold": 1.105655,
+            "left": {
+              "isLeaf": true,
+              "value": -0.918332
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.964927
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.026463,
+      "featureIndex": 1,
+      "threshold": 0.441143,
+      "left": {
+        "isLeaf": false,
+        "value": -0.422041,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": -0.513866,
+          "featureIndex": 3,
+          "threshold": -1.153282,
+          "left": {
+            "isLeaf": false,
+            "value": -1.195924,
+            "featureIndex": 3,
+            "threshold": -1.872991,
+            "left": {
+              "isLeaf": true,
+              "value": -2.452391
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.053926
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.328058,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.597912
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.051151
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.257366,
+          "featureIndex": 21,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 1.933858,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 2.174833
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.275079
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.618361,
+            "featureIndex": 3,
+            "threshold": -0.99097,
+            "left": {
+              "isLeaf": true,
+              "value": -1.257581
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.751396
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.799397,
+        "featureIndex": 21,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 1.196126,
+          "featureIndex": 3,
+          "threshold": -0.012244,
+          "left": {
+            "isLeaf": true,
+            "value": 7.80439
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.136269,
+            "featureIndex": 3,
+            "threshold": 1.757629,
+            "left": {
+              "isLeaf": true,
+              "value": 0.966
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.098387
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.205371,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.220885,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.448121
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.661006
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.728619,
+            "featureIndex": 3,
+            "threshold": 0.452822,
+            "left": {
+              "isLeaf": true,
+              "value": 0.28409
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.212045
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.018617,
+      "featureIndex": 2,
+      "threshold": -0.105055,
+      "left": {
+        "isLeaf": false,
+        "value": -0.55642,
+        "featureIndex": 28,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": -0.876436,
+          "featureIndex": 31,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -1.232231,
+            "featureIndex": 27,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.492705
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.76699
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.087009,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.40338
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.876485
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.134842,
+          "featureIndex": 3,
+          "threshold": -1.046856,
+          "left": {
+            "isLeaf": false,
+            "value": -0.640066,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -0.910105
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.07361
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.212181,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -0.023704
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.088325
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.506286,
+        "featureIndex": 3,
+        "threshold": 1.244453,
+        "left": {
+          "isLeaf": false,
+          "value": 0.287072,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.456738,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.704909
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.265877
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.370178,
+            "featureIndex": 4,
+            "threshold": 1.31246,
+            "left": {
+              "isLeaf": true,
+              "value": -0.287556
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.503282
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.109273,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 0.80193,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.663563
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.895029
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.946626,
+            "featureIndex": 4,
+            "threshold": 0.427278,
+            "left": {
+              "isLeaf": true,
+              "value": 2.316943
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.804816
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.003227,
+      "featureIndex": 3,
+      "threshold": -0.33881,
+      "left": {
+        "isLeaf": false,
+        "value": -0.59192,
+        "featureIndex": 7,
+        "threshold": 0.458348,
+        "left": {
+          "isLeaf": false,
+          "value": -0.810972,
+          "featureIndex": 4,
+          "threshold": 2.106386,
+          "left": {
+            "isLeaf": false,
+            "value": -0.731082,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.802713
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.638331
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -2.081766,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.108022
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.4587
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.053912,
+          "featureIndex": 22,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.286217,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.671194
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.351272
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.117093,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.733953
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.784892
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.407232,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": 0.323808,
+          "featureIndex": 2,
+          "threshold": 1.385049,
+          "left": {
+            "isLeaf": false,
+            "value": 0.167504,
+            "featureIndex": 4,
+            "threshold": 0.281269,
+            "left": {
+              "isLeaf": true,
+              "value": 0.38338
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.371867
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.102702,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.650812
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.859238
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.838494,
+          "featureIndex": 21,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 2.355509,
+            "featureIndex": 2,
+            "threshold": 1.012523,
+            "left": {
+              "isLeaf": true,
+              "value": 1.898662
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.182185
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.567498,
+            "featureIndex": 9,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.850511
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.847565
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.003275,
+      "featureIndex": 1,
+      "threshold": 0.441143,
+      "left": {
+        "isLeaf": false,
+        "value": -0.344937,
+        "featureIndex": 30,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": -0.203151,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.025638,
+            "featureIndex": 4,
+            "threshold": 0.737548,
+            "left": {
+              "isLeaf": true,
+              "value": 0.214797
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.570294
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.821609,
+            "featureIndex": 27,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.036662
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.479771
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.900409,
+          "featureIndex": 3,
+          "threshold": -0.630387,
+          "left": {
+            "isLeaf": false,
+            "value": -1.328535,
+            "featureIndex": 4,
+            "threshold": 0.856181,
+            "left": {
+              "isLeaf": true,
+              "value": -1.165925
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.995235
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.526104,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.602706
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.312341
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.597709,
+        "featureIndex": 29,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.808884,
+          "featureIndex": 30,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 1.052634,
+            "featureIndex": 2,
+            "threshold": 1.012523,
+            "left": {
+              "isLeaf": true,
+              "value": 0.707555
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.556736
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.052126,
+            "featureIndex": 4,
+            "threshold": -0.17501,
+            "left": {
+              "isLeaf": true,
+              "value": 0.558364
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.388081
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.108878,
+          "featureIndex": 4,
+          "threshold": -0.394025,
+          "left": {
+            "isLeaf": false,
+            "value": 0.390062,
+            "featureIndex": 2,
+            "threshold": 0.267471,
+            "left": {
+              "isLeaf": true,
+              "value": -0.388298
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.723645
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.263828,
+            "featureIndex": 3,
+            "threshold": 1.945696,
+            "left": {
+              "isLeaf": true,
+              "value": -0.313141
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.67171
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.008418,
+      "featureIndex": 3,
+      "threshold": 0.452822,
+      "left": {
+        "isLeaf": false,
+        "value": -0.27577,
+        "featureIndex": 3,
+        "threshold": -1.129955,
+        "left": {
+          "isLeaf": false,
+          "value": -0.779988,
+          "featureIndex": 21,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.307689,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": -0.442659
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.716865
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.07188,
+            "featureIndex": 0,
+            "threshold": 0.544189,
+            "left": {
+              "isLeaf": true,
+              "value": -0.694925
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.564534
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.129659,
+          "featureIndex": 30,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.000771,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.197256
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.540987
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.641993,
+            "featureIndex": 1,
+            "threshold": -0.885475,
+            "left": {
+              "isLeaf": true,
+              "value": -0.99478
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.4656
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.518126,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": 0.430994,
+          "featureIndex": 3,
+          "threshold": 1.757629,
+          "left": {
+            "isLeaf": false,
+            "value": 0.335209,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 0.165882
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.792734
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.419878,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.104806
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.825585
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.977585,
+          "featureIndex": 21,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 2.362821,
+            "featureIndex": 3,
+            "threshold": 1.431548,
+            "left": {
+              "isLeaf": true,
+              "value": 1.958989
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 3.23779
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.51369,
+            "featureIndex": 4,
+            "threshold": 0.664543,
+            "left": {
+              "isLeaf": true,
+              "value": 1.440334
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.876278
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.017563,
+      "featureIndex": 1,
+      "threshold": 0.645238,
+      "left": {
+        "isLeaf": false,
+        "value": -0.22493,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": -0.286743,
+          "featureIndex": 1,
+          "threshold": -0.885475,
+          "left": {
+            "isLeaf": false,
+            "value": -0.635034,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.492033
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.177809
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.072687,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.048686
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.527968
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.960516,
+          "featureIndex": 17,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 1.280127,
+            "featureIndex": 14,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.486784
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.55395
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.334871,
+            "featureIndex": 3,
+            "threshold": -0.616294,
+            "left": {
+              "isLeaf": true,
+              "value": -2.091038
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.427471
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.509857,
+        "featureIndex": 29,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.684971,
+          "featureIndex": 30,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.902157,
+            "featureIndex": 3,
+            "threshold": 1.757629,
+            "left": {
+              "isLeaf": true,
+              "value": 0.789792
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.290411
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.040151,
+            "featureIndex": 4,
+            "threshold": -0.17501,
+            "left": {
+              "isLeaf": true,
+              "value": 0.422327
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.421016
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.025434,
+          "featureIndex": 0,
+          "threshold": -1.777835,
+          "left": {
+            "isLeaf": false,
+            "value": 1.393118,
+            "featureIndex": 2,
+            "threshold": 0.965957,
+            "left": {
+              "isLeaf": true,
+              "value": 0.817232
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.400919
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.120004,
+            "featureIndex": 3,
+            "threshold": 1.834411,
+            "left": {
+              "isLeaf": true,
+              "value": -0.181005
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.07713
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.003262,
+      "featureIndex": 1,
+      "threshold": 0.339095,
+      "left": {
+        "isLeaf": false,
+        "value": -0.258455,
+        "featureIndex": 21,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": -0.110595,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -0.171629,
+            "featureIndex": 4,
+            "threshold": 1.595353,
+            "left": {
+              "isLeaf": true,
+              "value": -0.086456
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.971594
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.157968,
+            "featureIndex": 23,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.929196
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.660401
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.655251,
+          "featureIndex": 0,
+          "threshold": 0.544189,
+          "left": {
+            "isLeaf": false,
+            "value": -0.461325,
+            "featureIndex": 27,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.691939
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.080226
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.25623,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.828557
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.493094
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.400396,
+        "featureIndex": 22,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.21305,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.013636,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.187016
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.554842
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.493063,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": 0.329237
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.052591
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.810775,
+          "featureIndex": 3,
+          "threshold": 0.216644,
+          "left": {
+            "isLeaf": true,
+            "value": 8.791887
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.708124,
+            "featureIndex": 2,
+            "threshold": 1.105655,
+            "left": {
+              "isLeaf": true,
+              "value": 0.254187
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.98947
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.003631,
+      "featureIndex": 1,
+      "threshold": 0.339095,
+      "left": {
+        "isLeaf": false,
+        "value": -0.224393,
+        "featureIndex": 27,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": -0.422757,
+          "featureIndex": 4,
+          "threshold": 0.810553,
+          "left": {
+            "isLeaf": false,
+            "value": -0.29534,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.158591
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.823618
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.107622,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.25739
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.308858
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.111647,
+          "featureIndex": 4,
+          "threshold": 1.595353,
+          "left": {
+            "isLeaf": false,
+            "value": 0.245312,
+            "featureIndex": 8,
+            "threshold": 2.015873,
+            "left": {
+              "isLeaf": true,
+              "value": 0.173745
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.223389
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.623508,
+            "featureIndex": 15,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -1.026791
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.116819
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.358923,
+        "featureIndex": 7,
+        "threshold": 0.458348,
+        "left": {
+          "isLeaf": false,
+          "value": 0.164542,
+          "featureIndex": 31,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.102763,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.132705
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.362936
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.927274,
+            "featureIndex": 5,
+            "threshold": -0.020788,
+            "left": {
+              "isLeaf": true,
+              "value": 0.402841
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.282536
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.816212,
+          "featureIndex": 22,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.41868,
+            "featureIndex": 14,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.09594
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.965802
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.603246,
+            "featureIndex": 3,
+            "threshold": 0.244344,
+            "left": {
+              "isLeaf": true,
+              "value": 7.736861
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.344989
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.017065,
+      "featureIndex": 1,
+      "threshold": -0.68138,
+      "left": {
+        "isLeaf": false,
+        "value": -0.34622,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": -0.422446,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -0.593256,
+            "featureIndex": 0,
+            "threshold": -1.144556,
+            "left": {
+              "isLeaf": true,
+              "value": 0.991299
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.649009
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.007301,
+            "featureIndex": 16,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.215277
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.516053
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.933406,
+          "featureIndex": 0,
+          "threshold": -0.616823,
+          "left": {
+            "isLeaf": true,
+            "value": -1.710562
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.320329,
+            "featureIndex": 6,
+            "threshold": -0.809919,
+            "left": {
+              "isLeaf": true,
+              "value": 0.450034
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.001429
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.196348,
+        "featureIndex": 29,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.319869,
+          "featureIndex": 30,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.472522,
+            "featureIndex": 22,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.275795
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.8431
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.126833,
+            "featureIndex": 3,
+            "threshold": 1.557898,
+            "left": {
+              "isLeaf": true,
+              "value": -0.19976
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.486973
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.256563,
+          "featureIndex": 4,
+          "threshold": 0.993065,
+          "left": {
+            "isLeaf": false,
+            "value": -0.176305,
+            "featureIndex": 0,
+            "threshold": -1.777835,
+            "left": {
+              "isLeaf": true,
+              "value": 1.341637
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.218211
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.216802,
+            "featureIndex": 4,
+            "threshold": 1.631856,
+            "left": {
+              "isLeaf": true,
+              "value": -0.929679
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.82295
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.020556,
+      "featureIndex": 1,
+      "threshold": -0.987522,
+      "left": {
+        "isLeaf": false,
+        "value": -0.466225,
+        "featureIndex": 4,
+        "threshold": 2.106386,
+        "left": {
+          "isLeaf": false,
+          "value": -0.377919,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": -0.56233,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.273221
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.712026
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.084916,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.83183
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.58496
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -1.543957,
+          "featureIndex": 4,
+          "threshold": 3.87675,
+          "left": {
+            "isLeaf": false,
+            "value": -1.264943,
+            "featureIndex": 1,
+            "threshold": -1.191617,
+            "left": {
+              "isLeaf": true,
+              "value": -0.694435
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.063654
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -2.799521,
+            "featureIndex": 2,
+            "threshold": -1.222632,
+            "left": {
+              "isLeaf": true,
+              "value": -2.458657
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -3.140386
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.112299,
+        "featureIndex": 29,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.221913,
+          "featureIndex": 30,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.361447,
+            "featureIndex": 4,
+            "threshold": 0.737548,
+            "left": {
+              "isLeaf": true,
+              "value": 0.472595
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.300052
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.200372,
+            "featureIndex": 1,
+            "threshold": 1.053428,
+            "left": {
+              "isLeaf": true,
+              "value": -0.326327
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.255833
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.283143,
+          "featureIndex": 1,
+          "threshold": 0.849333,
+          "left": {
+            "isLeaf": false,
+            "value": -0.420702,
+            "featureIndex": 4,
+            "threshold": -0.357522,
+            "left": {
+              "isLeaf": true,
+              "value": -0.131005
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.561636
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.027542,
+            "featureIndex": 2,
+            "threshold": -0.011923,
+            "left": {
+              "isLeaf": true,
+              "value": -1.525248
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.014061
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.004062,
+      "featureIndex": 7,
+      "threshold": 0.458348,
+      "left": {
+        "isLeaf": false,
+        "value": -0.126208,
+        "featureIndex": 3,
+        "threshold": -0.477795,
+        "left": {
+          "isLeaf": false,
+          "value": -0.418558,
+          "featureIndex": 26,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.108179,
+            "featureIndex": 0,
+            "threshold": 0.333096,
+            "left": {
+              "isLeaf": true,
+              "value": 0.158492
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.437933
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.56975,
+            "featureIndex": 0,
+            "threshold": 1.599654,
+            "left": {
+              "isLeaf": true,
+              "value": -0.486738
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.131209
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.031383,
+          "featureIndex": 4,
+          "threshold": -0.284518,
+          "left": {
+            "isLeaf": false,
+            "value": 0.323269,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.248328
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.003975
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.098622,
+            "featureIndex": 3,
+            "threshold": 1.20266,
+            "left": {
+              "isLeaf": true,
+              "value": -0.21563
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.223825
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.33346,
+        "featureIndex": 22,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.119917,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.099684,
+            "featureIndex": 0,
+            "threshold": -1.566742,
+            "left": {
+              "isLeaf": true,
+              "value": 1.031796
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.185009
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.51138,
+            "featureIndex": 12,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.377254
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.611217
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.866796,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 1.089805,
+            "featureIndex": 4,
+            "threshold": -0.220638,
+            "left": {
+              "isLeaf": true,
+              "value": 1.635426
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.65204
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.175465,
+            "featureIndex": 1,
+            "threshold": 0.849333,
+            "left": {
+              "isLeaf": true,
+              "value": -0.119534
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.015077
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.008064,
+      "featureIndex": 2,
+      "threshold": -0.105055,
+      "left": {
+        "isLeaf": false,
+        "value": -0.229755,
+        "featureIndex": 3,
+        "threshold": -1.485679,
+        "left": {
+          "isLeaf": false,
+          "value": -0.641775,
+          "featureIndex": 21,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.172145,
+            "featureIndex": 5,
+            "threshold": -0.881859,
+            "left": {
+              "isLeaf": true,
+              "value": 0.40162
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.45203
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.880503,
+            "featureIndex": 0,
+            "threshold": 1.599654,
+            "left": {
+              "isLeaf": true,
+              "value": -0.564264
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.139245
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.152873,
+          "featureIndex": 4,
+          "threshold": 2.079009,
+          "left": {
+            "isLeaf": false,
+            "value": -0.111932,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.028308
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.450587
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.82108,
+            "featureIndex": 3,
+            "threshold": -0.852471,
+            "left": {
+              "isLeaf": true,
+              "value": -0.214762
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.310045
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.176972,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": 0.124288,
+          "featureIndex": 4,
+          "threshold": 0.463781,
+          "left": {
+            "isLeaf": false,
+            "value": 0.237247,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.141254
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.69376
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.27581,
+            "featureIndex": 3,
+            "threshold": 1.868914,
+            "left": {
+              "isLeaf": true,
+              "value": -0.313225
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.470229
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.032442,
+          "featureIndex": 3,
+          "threshold": 1.133168,
+          "left": {
+            "isLeaf": false,
+            "value": 0.674587,
+            "featureIndex": 6,
+            "threshold": -0.809919,
+            "left": {
+              "isLeaf": true,
+              "value": 0.125958
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.11703
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.867437,
+            "featureIndex": 1,
+            "threshold": 1.461618,
+            "left": {
+              "isLeaf": true,
+              "value": 1.504453
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.593406
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.016281,
+      "featureIndex": 8,
+      "threshold": 2.015873,
+      "left": {
+        "isLeaf": false,
+        "value": -0.059795,
+        "featureIndex": 1,
+        "threshold": 0.645238,
+        "left": {
+          "isLeaf": false,
+          "value": -0.168962,
+          "featureIndex": 5,
+          "threshold": 0.840283,
+          "left": {
+            "isLeaf": false,
+            "value": -0.066455,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.144136
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.19697
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.4105,
+            "featureIndex": 4,
+            "threshold": 3.885875,
+            "left": {
+              "isLeaf": true,
+              "value": -0.390302
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -2.442389
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.209568,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 0.056145,
+            "featureIndex": 31,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.000974
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.719652
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.597038,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.327913
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.152109
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.761767,
+        "featureIndex": 21,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 1.214992,
+          "featureIndex": 4,
+          "threshold": -1.014564,
+          "left": {
+            "isLeaf": true,
+            "value": 3.695104
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.095468,
+            "featureIndex": 17,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.309649
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.039863
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.077182,
+          "featureIndex": 9,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.178914,
+            "featureIndex": 4,
+            "threshold": -0.540034,
+            "left": {
+              "isLeaf": true,
+              "value": 1.1317
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.083923
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -1.024739,
+            "featureIndex": 4,
+            "threshold": -0.448778,
+            "left": {
+              "isLeaf": true,
+              "value": -1.763561
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.532191
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.007894,
+      "featureIndex": 8,
+      "threshold": 2.015873,
+      "left": {
+        "isLeaf": false,
+        "value": -0.032974,
+        "featureIndex": 7,
+        "threshold": 0.458348,
+        "left": {
+          "isLeaf": false,
+          "value": -0.123585,
+          "featureIndex": 1,
+          "threshold": -0.987522,
+          "left": {
+            "isLeaf": false,
+            "value": -0.421982,
+            "featureIndex": 4,
+            "threshold": 1.741363,
+            "left": {
+              "isLeaf": true,
+              "value": -0.338526
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.007916
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.036881,
+            "featureIndex": 4,
+            "threshold": -0.248015,
+            "left": {
+              "isLeaf": true,
+              "value": 0.193357
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.15529
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.193887,
+          "featureIndex": 5,
+          "threshold": -0.574546,
+          "left": {
+            "isLeaf": false,
+            "value": 0.450372,
+            "featureIndex": 1,
+            "threshold": 1.76776,
+            "left": {
+              "isLeaf": true,
+              "value": 0.391798
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.219289
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.021808,
+            "featureIndex": 3,
+            "threshold": 1.799421,
+            "left": {
+              "isLeaf": true,
+              "value": -0.058981
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 2.23954
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.72173,
+        "featureIndex": 21,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 1.037714,
+          "featureIndex": 4,
+          "threshold": -1.014564,
+          "left": {
+            "isLeaf": true,
+            "value": 3.251692
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.938209,
+            "featureIndex": 2,
+            "threshold": 1.012523,
+            "left": {
+              "isLeaf": true,
+              "value": 0.707906
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.639588
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.053854,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.692747,
+            "featureIndex": 3,
+            "threshold": 0.515025,
+            "left": {
+              "isLeaf": true,
+              "value": -1.008267
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.332695
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.523937,
+            "featureIndex": 6,
+            "threshold": -0.809919,
+            "left": {
+              "isLeaf": true,
+              "value": 0.187009
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.793479
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.011777,
+      "featureIndex": 21,
+      "threshold": 0.5,
+      "left": {
+        "isLeaf": false,
+        "value": 0.099203,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": 0.051028,
+          "featureIndex": 4,
+          "threshold": 1.595353,
+          "left": {
+            "isLeaf": false,
+            "value": 0.100049,
+            "featureIndex": 7,
+            "threshold": 0.458348,
+            "left": {
+              "isLeaf": true,
+              "value": -0.007111
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.367827
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.652848,
+            "featureIndex": 3,
+            "threshold": 0.674906,
+            "left": {
+              "isLeaf": true,
+              "value": -0.601809
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.954349
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.97064,
+          "featureIndex": 4,
+          "threshold": -1.014564,
+          "left": {
+            "isLeaf": true,
+            "value": 2.861489
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.882693,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.372815
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.562229
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": -0.246586,
+        "featureIndex": 0,
+        "threshold": -0.511277,
+        "left": {
+          "isLeaf": false,
+          "value": -0.005674,
+          "featureIndex": 19,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.135078,
+            "featureIndex": 0,
+            "threshold": -1.566742,
+            "left": {
+              "isLeaf": true,
+              "value": 0.301724
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.277514
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.50033,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.403052
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.833155
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.461665,
+          "featureIndex": 12,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.573463,
+            "featureIndex": 3,
+            "threshold": 0.695802,
+            "left": {
+              "isLeaf": true,
+              "value": -0.540325
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.700183
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.033643,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.258999
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.420964
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.017402,
+      "featureIndex": 3,
+      "threshold": 1.757629,
+      "left": {
+        "isLeaf": false,
+        "value": -0.045743,
+        "featureIndex": 0,
+        "threshold": -1.566742,
+        "left": {
+          "isLeaf": false,
+          "value": 0.488579,
+          "featureIndex": 31,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.365788,
+            "featureIndex": 2,
+            "threshold": -0.105055,
+            "left": {
+              "isLeaf": true,
+              "value": 2.296793
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.308993
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.499797,
+            "featureIndex": 4,
+            "threshold": 0.07138,
+            "left": {
+              "isLeaf": true,
+              "value": 2.260784
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.412672
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.082423,
+          "featureIndex": 22,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.163444,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.29399
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.00404
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.125625,
+            "featureIndex": 4,
+            "threshold": -0.065503,
+            "left": {
+              "isLeaf": true,
+              "value": 0.389128
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.175774
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.787992,
+        "featureIndex": 2,
+        "threshold": 1.198786,
+        "left": {
+          "isLeaf": true,
+          "value": -1.624509
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.905675,
+          "featureIndex": 4,
+          "threshold": 0.746674,
+          "left": {
+            "isLeaf": false,
+            "value": 1.027263,
+            "featureIndex": 30,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.280961
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.362816
+            }
+          },
+          "right": {
+            "isLeaf": true,
+            "value": -0.634438
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.016366,
+      "featureIndex": 3,
+      "threshold": 1.757629,
+      "left": {
+        "isLeaf": false,
+        "value": -0.011113,
+        "featureIndex": 30,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.053642,
+          "featureIndex": 29,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.161968,
+            "featureIndex": 4,
+            "threshold": -0.065503,
+            "left": {
+              "isLeaf": true,
+              "value": 0.342951
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.036981
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.240826,
+            "featureIndex": 3,
+            "threshold": -0.459328,
+            "left": {
+              "isLeaf": true,
+              "value": -0.455842
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.09928
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.274281,
+          "featureIndex": 2,
+          "threshold": -1.874552,
+          "left": {
+            "isLeaf": true,
+            "value": -2.341265
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.257056,
+            "featureIndex": 1,
+            "threshold": 1.053428,
+            "left": {
+              "isLeaf": true,
+              "value": -0.329137
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.138417
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.868931,
+        "featureIndex": 2,
+        "threshold": 1.198786,
+        "left": {
+          "isLeaf": true,
+          "value": -1.429567
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.991517,
+          "featureIndex": 26,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.429044,
+            "featureIndex": 20,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -2.455544
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.036326
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.240303,
+            "featureIndex": 2,
+            "threshold": 1.385049,
+            "left": {
+              "isLeaf": true,
+              "value": 2.083099
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.150644
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.006035,
+      "featureIndex": 22,
+      "threshold": 0.5,
+      "left": {
+        "isLeaf": false,
+        "value": -0.087887,
+        "featureIndex": 0,
+        "threshold": -1.566742,
+        "left": {
+          "isLeaf": false,
+          "value": 0.374658,
+          "featureIndex": 31,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.262971,
+            "featureIndex": 0,
+            "threshold": -1.777835,
+            "left": {
+              "isLeaf": true,
+              "value": 0.828724
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.1354
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 1.195887,
+            "featureIndex": 4,
+            "threshold": 0.080506,
+            "left": {
+              "isLeaf": true,
+              "value": 2.012708
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.029001
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.128282,
+          "featureIndex": 3,
+          "threshold": -1.865701,
+          "left": {
+            "isLeaf": false,
+            "value": -0.964386,
+            "featureIndex": 0,
+            "threshold": 1.810747,
+            "left": {
+              "isLeaf": true,
+              "value": -0.749281
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.76335
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.110961,
+            "featureIndex": 4,
+            "threshold": 3.87675,
+            "left": {
+              "isLeaf": true,
+              "value": -0.103924
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.972352
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.223954,
+        "featureIndex": 8,
+        "threshold": 2.015873,
+        "left": {
+          "isLeaf": false,
+          "value": 0.175975,
+          "featureIndex": 30,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.305229,
+            "featureIndex": 3,
+            "threshold": 1.660436,
+            "left": {
+              "isLeaf": true,
+              "value": 0.224284
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.984588
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.167395,
+            "featureIndex": 4,
+            "threshold": -0.193262,
+            "left": {
+              "isLeaf": true,
+              "value": 0.169024
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.420453
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 1.138072,
+          "featureIndex": 2,
+          "threshold": -0.570712,
+          "left": {
+            "isLeaf": true,
+            "value": 2.322343
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.958637,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.610233
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.632839
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": -0.009739,
+      "featureIndex": 12,
+      "threshold": 0.5,
+      "left": {
+        "isLeaf": false,
+        "value": -0.056859,
+        "featureIndex": 0,
+        "threshold": -0.511277,
+        "left": {
+          "isLeaf": false,
+          "value": 0.105071,
+          "featureIndex": 19,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.011837,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.24085
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.115219
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.520055,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.155186
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.877932
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.155507,
+          "featureIndex": 26,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.077075,
+            "featureIndex": 1,
+            "threshold": 0.237048,
+            "left": {
+              "isLeaf": true,
+              "value": 0.223557
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.922723
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.286401,
+            "featureIndex": 4,
+            "threshold": -0.48528,
+            "left": {
+              "isLeaf": true,
+              "value": 0.027771
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.440281
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.30771,
+        "featureIndex": 3,
+        "threshold": 0.161245,
+        "left": {
+          "isLeaf": true,
+          "value": 4.129345
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.260383,
+          "featureIndex": 0,
+          "threshold": 0.122003,
+          "left": {
+            "isLeaf": false,
+            "value": 1.199684,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 1.545005
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.134944
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.092406,
+            "featureIndex": 1,
+            "threshold": 0.95138,
+            "left": {
+              "isLeaf": true,
+              "value": 0.492878
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.24356
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.004181,
+      "featureIndex": 22,
+      "threshold": 0.5,
+      "left": {
+        "isLeaf": false,
+        "value": -0.082433,
+        "featureIndex": 0,
+        "threshold": 0.544189,
+        "left": {
+          "isLeaf": false,
+          "value": 0.000989,
+          "featureIndex": 0,
+          "threshold": -1.777835,
+          "left": {
+            "isLeaf": false,
+            "value": 0.879609,
+            "featureIndex": 2,
+            "threshold": 0.360603,
+            "left": {
+              "isLeaf": true,
+              "value": -0.609796
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.163306
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.015639,
+            "featureIndex": 29,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.047785
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.218193
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.335899,
+          "featureIndex": 4,
+          "threshold": 1.175576,
+          "left": {
+            "isLeaf": false,
+            "value": -0.246326,
+            "featureIndex": 3,
+            "threshold": -1.644103,
+            "left": {
+              "isLeaf": true,
+              "value": -0.649493
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.141032
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.76844,
+            "featureIndex": 4,
+            "threshold": 1.339837,
+            "left": {
+              "isLeaf": true,
+              "value": -2.003838
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.662549
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.213294,
+        "featureIndex": 4,
+        "threshold": 1.494972,
+        "left": {
+          "isLeaf": false,
+          "value": 0.265173,
+          "featureIndex": 7,
+          "threshold": 0.458348,
+          "left": {
+            "isLeaf": false,
+            "value": 0.122098,
+            "featureIndex": 4,
+            "threshold": 0.117008,
+            "left": {
+              "isLeaf": true,
+              "value": 0.276769
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.159123
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.606354,
+            "featureIndex": 28,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.343714
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.302119
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.773806,
+          "featureIndex": 3,
+          "threshold": -0.616294,
+          "left": {
+            "isLeaf": false,
+            "value": -2.07344,
+            "featureIndex": 0,
+            "threshold": -0.08909,
+            "left": {
+              "isLeaf": true,
+              "value": -2.417605
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.729276
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.415286,
+            "featureIndex": 1,
+            "threshold": -1.191617,
+            "left": {
+              "isLeaf": true,
+              "value": 0.35788
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.709825
+            }
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.008785,
+      "featureIndex": 29,
+      "threshold": 0.5,
+      "left": {
+        "isLeaf": false,
+        "value": 0.067837,
+        "featureIndex": 30,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.152682,
+          "featureIndex": 4,
+          "threshold": 0.737548,
+          "left": {
+            "isLeaf": false,
+            "value": 0.224068,
+            "featureIndex": 2,
+            "threshold": 1.385049,
+            "left": {
+              "isLeaf": true,
+              "value": 0.170966
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.672677
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.155008,
+            "featureIndex": 27,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.352063
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.05087
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.176618,
+          "featureIndex": 3,
+          "threshold": -0.67218,
+          "left": {
+            "isLeaf": false,
+            "value": -0.422465,
+            "featureIndex": 5,
+            "threshold": -0.881859,
+            "left": {
+              "isLeaf": true,
+              "value": 0.239817
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.593744
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.076635,
+            "featureIndex": 0,
+            "threshold": 2.021841,
+            "left": {
+              "isLeaf": true,
+              "value": -0.055053
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.161919
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": -0.194272,
+        "featureIndex": 5,
+        "threshold": 1.223496,
+        "left": {
+          "isLeaf": false,
+          "value": -0.249912,
+          "featureIndex": 0,
+          "threshold": 0.755282,
+          "left": {
+            "isLeaf": false,
+            "value": -0.17149,
+            "featureIndex": 12,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.238803
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.312328
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.564403,
+            "featureIndex": 1,
+            "threshold": 0.747285,
+            "left": {
+              "isLeaf": true,
+              "value": -0.446015
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -1.896264
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.151546,
+          "featureIndex": 3,
+          "threshold": 1.438838,
+          "left": {
+            "isLeaf": false,
+            "value": 0.024033,
+            "featureIndex": 2,
+            "threshold": -1.315764,
+            "left": {
+              "isLeaf": true,
+              "value": -0.467442
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.173231
+            }
+          },
+          "right": {
+            "isLeaf": true,
+            "value": 1.702955
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.013916,
+      "featureIndex": 8,
+      "threshold": 2.015873,
+      "left": {
+        "isLeaf": false,
+        "value": -0.013656,
+        "featureIndex": 7,
+        "threshold": 0.458348,
+        "left": {
+          "isLeaf": false,
+          "value": -0.085391,
+          "featureIndex": 0,
+          "threshold": -0.511277,
+          "left": {
+            "isLeaf": false,
+            "value": 0.125325,
+            "featureIndex": 4,
+            "threshold": -0.430527,
+            "left": {
+              "isLeaf": true,
+              "value": 0.382038
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.049573
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": -0.185758,
+            "featureIndex": 12,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.254338
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.104314
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": 0.163769,
+          "featureIndex": 28,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": 0.005222,
+            "featureIndex": 3,
+            "threshold": -1.93568,
+            "left": {
+              "isLeaf": true,
+              "value": -1.762607
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.024607
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.478811,
+            "featureIndex": 12,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.322853
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.419284
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.553459,
+        "featureIndex": 17,
+        "threshold": 0.5,
+        "left": {
+          "isLeaf": false,
+          "value": 0.756305,
+          "featureIndex": 0,
+          "threshold": -0.72237,
+          "left": {
+            "isLeaf": true,
+            "value": 2.163138
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.669285,
+            "featureIndex": 14,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.836336
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.243928
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.491199,
+          "featureIndex": 3,
+          "threshold": 0.598124,
+          "left": {
+            "isLeaf": false,
+            "value": -1.231316,
+            "featureIndex": 21,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -2.138752
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.664169
+            }
+          },
+          "right": {
+            "isLeaf": true,
+            "value": 0.883305
+          }
+        }
+      }
+    },
+    {
+      "isLeaf": false,
+      "value": 0.018677,
+      "featureIndex": 22,
+      "threshold": 0.5,
+      "left": {
+        "isLeaf": false,
+        "value": -0.048128,
+        "featureIndex": 0,
+        "threshold": -0.511277,
+        "left": {
+          "isLeaf": false,
+          "value": 0.081017,
+          "featureIndex": 19,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.042972,
+            "featureIndex": 0,
+            "threshold": -1.777835,
+            "left": {
+              "isLeaf": true,
+              "value": 0.779449
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.084011
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.54686,
+            "featureIndex": 26,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.084899
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.846115
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.124582,
+          "featureIndex": 8,
+          "threshold": 2.015873,
+          "left": {
+            "isLeaf": false,
+            "value": -0.162701,
+            "featureIndex": 11,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": -0.134532
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.924741
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.564136,
+            "featureIndex": 18,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.221046
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.345617
+            }
+          }
+        }
+      },
+      "right": {
+        "isLeaf": false,
+        "value": 0.180584,
+        "featureIndex": 4,
+        "threshold": -0.193262,
+        "left": {
+          "isLeaf": false,
+          "value": 0.403392,
+          "featureIndex": 5,
+          "threshold": -0.881859,
+          "left": {
+            "isLeaf": false,
+            "value": 1.012298,
+            "featureIndex": 5,
+            "threshold": -1.265072,
+            "left": {
+              "isLeaf": true,
+              "value": 0.296212
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 1.623955
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.180377,
+            "featureIndex": 4,
+            "threshold": -0.430527,
+            "left": {
+              "isLeaf": true,
+              "value": 0.351766
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.100924
+            }
+          }
+        },
+        "right": {
+          "isLeaf": false,
+          "value": -0.001166,
+          "featureIndex": 27,
+          "threshold": 0.5,
+          "left": {
+            "isLeaf": false,
+            "value": -0.198454,
+            "featureIndex": 2,
+            "threshold": 1.850706,
+            "left": {
+              "isLeaf": true,
+              "value": -0.305444
+            },
+            "right": {
+              "isLeaf": true,
+              "value": 0.79502
+            }
+          },
+          "right": {
+            "isLeaf": false,
+            "value": 0.221945,
+            "featureIndex": 19,
+            "threshold": 0.5,
+            "left": {
+              "isLeaf": true,
+              "value": 0.378832
+            },
+            "right": {
+              "isLeaf": true,
+              "value": -0.98323
+            }
+          }
+        }
+      }
+    }
+  ],
+  "basePrediction": 32.716062,
+  "learningRate": 0.12,
+  "residualStd": 1.7644,
+  "residualQuantile90": 2.85,
+  "featureImportances": [
+    {
+      "feature": "rolling_7d_avg_demand",
+      "importance": 0.9011
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.0414
+    },
+    {
+      "feature": "is_festival",
+      "importance": 0.0199
+    },
+    {
+      "feature": "segment_hostel_student",
+      "importance": 0.0098
+    },
+    {
+      "feature": "chef_capacity",
+      "importance": 0.0096
+    },
+    {
+      "feature": "prev_slot_demand",
+      "importance": 0.0027
+    },
+    {
+      "feature": "segment_pg_resident",
+      "importance": 0.0026
+    },
+    {
+      "feature": "segment_working_professional",
+      "importance": 0.0023
+    },
+    {
+      "feature": "cuisine_Bihar",
+      "importance": 0.0018
+    },
+    {
+      "feature": "segment_family_household",
+      "importance": 0.0018
+    },
+    {
+      "feature": "local_demand_trend",
+      "importance": 0.0015
+    },
+    {
+      "feature": "price",
+      "importance": 0.0012
+    },
+    {
+      "feature": "slot_breakfast",
+      "importance": 0.0012
+    },
+    {
+      "feature": "category_sweet_festive",
+      "importance": 0.0009
+    },
+    {
+      "feature": "slot_lunch",
+      "importance": 0.0007
+    },
+    {
+      "feature": "cuisine_Punjab",
+      "importance": 0.0004
+    },
+    {
+      "feature": "day_of_week_sin",
+      "importance": 0.0002
+    },
+    {
+      "feature": "category_snack",
+      "importance": 0.0002
+    },
+    {
+      "feature": "season_monsoon",
+      "importance": 0.0002
+    },
+    {
+      "feature": "season_festive_autumn",
+      "importance": 0.0002
+    },
+    {
+      "feature": "day_of_week_cos",
+      "importance": 0.0001
+    },
+    {
+      "feature": "cuisine_South India",
+      "importance": 0.0001
+    },
+    {
+      "feature": "category_street_homestyle",
+      "importance": 0.0001
+    },
+    {
+      "feature": "cuisine_Maharashtra",
+      "importance": 0
+    },
+    {
+      "feature": "cuisine_Gujarat",
+      "importance": 0
+    },
+    {
+      "feature": "cuisine_Rajasthan",
+      "importance": 0
+    },
+    {
+      "feature": "cuisine_Bengal",
+      "importance": 0
+    },
+    {
+      "feature": "category_thali_meal",
+      "importance": 0
+    },
+    {
+      "feature": "category_rice_combo",
+      "importance": 0
+    },
+    {
+      "feature": "slot_dinner",
+      "importance": 0
+    },
+    {
+      "feature": "season_winter",
+      "importance": 0
+    },
+    {
+      "feature": "season_summer",
+      "importance": 0
+    }
+  ],
+  "datasetFingerprint": "e5557b88bcfeec13",
+  "trainMetrics": {
+    "mae": 1.1172,
+    "rmse": 1.4241,
+    "r2": 0.9824,
+    "mape": 3.82,
+    "sampleCount": 2976
+  },
+  "testMetrics": {
+    "mae": 1.3751,
+    "rmse": 1.7669,
+    "r2": 0.9725,
+    "mape": 4.08,
+    "sampleCount": 744
+  },
+  "trainedAt": "2026-12-10T12:45:02.536Z",
+  "trainingDurationMs": 2576
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Taste of Home 2.0",
+  "description": "Ghar Se Door, Ghar Jaisa Swaad — AI-powered women-led homemade food marketplace with an end-to-end MLOps demand forecasting, drift monitoring, and automated retraining pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
